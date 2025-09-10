@@ -1,0 +1,43 @@
+.container {
+  margin-top: 15px;
+}
+
+.empty {
+  text-align: center;
+  color: #e4040428;
+  font-style: italic;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 20px;
+  margin-bottom: 18px;
+  text-align: left;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(42, 245, 6, 0.12);
+}
+
+.bookTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fe0d0d;
+  margin-bottom: 10px;
+}
+
+.label {
+  font-weight: 600;
+  color: #d40000;
+  margin-right: 5px;
+}
