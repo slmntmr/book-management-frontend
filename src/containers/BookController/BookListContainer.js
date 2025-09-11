@@ -29,7 +29,8 @@ export default function BookListContainer() {
         {loading ? "Loading..." : "Get Books"}
       </button>
 
-      <BookList books={books} />
+      {/* ✅ setBooks prop’u eklendi */}
+      <BookList books={books} setBooks={setBooks} />
     </div>
   );
 }

@@ -4,7 +4,7 @@
 
 .empty {
   text-align: center;
-  color: #e4040428;
+  color: #71fc00; /* Koyu gri, okunaklı */
   font-style: italic;
 }
 
@@ -16,7 +16,7 @@
 
 .item {
   background: white;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #d1d5db; /* Hafif gri */
   border-radius: 14px;
   padding: 20px;
   margin-bottom: 18px;
@@ -26,18 +26,34 @@
 
 .item:hover {
   transform: translateY(-4px);
-  box-shadow: 0 8px 20px rgba(42, 245, 6, 0.12);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1); /* Nötr gölge */
 }
 
 .bookTitle {
   font-size: 20px;
   font-weight: 700;
-  color: #fe0d0d;
+  color: #1f2937; /* Koyu gri / siyah ton */
   margin-bottom: 10px;
 }
 
 .label {
   font-weight: 600;
-  color: #d40000;
+  color: #0061fe; /* Okunaklı koyu gri */
   margin-right: 5px;
+}
+
+.deleteButton {
+  background: #ef4444; /* Parlak ama göz yormayan kırmızı */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+.deleteButton:hover {
+  background: #b91c1c;
 }

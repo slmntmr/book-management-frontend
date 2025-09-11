@@ -1,8 +1,18 @@
 "use client";
 
-import styles from "@/styles/BookController/BookList.module.css";
 
-export default function BookList({ books }) {
+
+import styles from "@/styles/BookController/BookList.module.css";
+import { deleteBook } from "@/services/BookController/bookService";
+
+export default function BookList({ books, setBooks }) {
+  const handleDelete = async (id) => {
+    if (confirm("Are you sure you want to delete this book?")) {
+      await deleteBook(id);
+      setBooks(books.filter((book) => book.id !== id));
+    }
+  };
+
   return (
     <div className={styles.container}>
       {books.length === 0 ? (
@@ -16,6 +26,12 @@ export default function BookList({ books }) {
               <p><span className={styles.label}>Summary:</span> {book.summary}</p>
               <p><span className={styles.label}>Pages:</span> {book.pages}</p>
               <p><span className={styles.label}>Year:</span> {book.publishYear}</p>
+              <button
+                className={styles.deleteButton}
+                onClick={() => handleDelete(book.id)}
+              >
+                Delete
+              </button>
             </li>
           ))}
         </ul>
